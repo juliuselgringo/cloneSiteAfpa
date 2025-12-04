@@ -1,0 +1,43 @@
+:root{
+    --var-principal:#86BD24;
+    --var-secondaire:#E6007E;
+    --var-background:#e4ebe0;
+}
+
+body{
+    font-family: 'Arial';
+    background-color: white;
+
+}
+
+main{
+    text-align: center;
+    margin-left: 20vw;
+    margin-right: 20vw;
+}
+
+nav{
+    background-color: var(--var-principal);
+    padding: 10px;
+    padding-left: 30px;
+}
+
+nav a{
+    color:white;
+    text-decoration: none;
+    padding-right: 30px;
+    padding-left: 30px;
+    font-size: large;
+    border-right:1px solid white;
+}
+
+h1, h2{
+    text-align: center;
+}
+
+@media screen and (max-width: 1000px) {
+    main{
+        margin-left: 10vw;
+        margin-right: 10vw;
+    }
+}

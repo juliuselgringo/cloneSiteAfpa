@@ -1,0 +1,18 @@
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    margin: auto;
+    margin-bottom: 2vw;
+    width: 300px;
+}
+
+#demandeur-emplois{
+    display: inline;
+}
+
+#oui, #non{
+    width: 30px;
+}

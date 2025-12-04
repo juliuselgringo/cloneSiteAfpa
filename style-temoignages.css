@@ -1,0 +1,38 @@
+.temoignages{
+    display: flex;
+    flex-direction: column;
+}
+
+.temoin{
+    margin:3vw;
+    display:flex;
+    flex-direction: row;
+    background-color: var(--var-background);
+    border-bottom-right-radius: 50px;
+}
+
+#temoin2{
+    flex-direction: row-reverse;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 50px;
+}
+
+p{
+    text-align: left;
+    width:fit-content;
+    padding: 1vw;
+}
+
+.photo{
+    width:10vw;
+    height:12vw;
+    padding: 1vw;
+}
+
+@media screen and(max-width: 1000px){
+    .photo{
+    width:15vw;
+    height:18vw;
+    padding: 2vw;
+}
+}

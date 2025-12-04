@@ -1,0 +1,26 @@
+#description{
+    display:flex;
+    flex-direction: inline;
+    justify-content: center;
+
+}
+
+#description div{
+    width:35vw;
+    text-align: left;
+    padding: 2vw;
+}
+
+#habillage{
+    width:30vw;
+}
+
+details{
+    padding: 10px;
+    background-color: var(--var-background);
+    text-align: left;
+}
+
+summary{
+    color:var(--var-secondaire);
+}

@@ -1,0 +1,11 @@
+
+button{
+    margin: auto;
+    text-align: center;
+    justify-items: center;
+    background-color: var(--var-secondaire);
+    color:white;
+    border:none;
+    font-size: 30px;
+    padding: 10px;
+}
