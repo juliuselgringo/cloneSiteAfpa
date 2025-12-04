@@ -10,7 +10,17 @@
 <body>
     <header>
         <img src="Images\Images\logo.jpeg">
-        <nav>
+        <nav class="menu-compact">
+            <details>
+                <summary>Menu</summary>
+                <div><a href="index.html">Accueil</a></div>
+                <div><a href="formation.html">Formation</a></div>
+                <div><a href="temoignages.html">Témoignages</a></div>
+                <div><a href="references.html">Nos Références</a></div>
+                <div><a href="contact.html">Contactez-nous</a></div>
+            </details>
+        </nav>
+        <nav class="menu-classique">
             <a href="index.html">Accueil</a>
             <a href="formation.html">Formation</a>
             <a href="temoignages.html">Témoignages</a>
@@ -22,7 +32,11 @@
     <main>
         <h1>Devenez Concepteur Développeur d'Application</h1>
         <h2>Une formation gratuite et rémunérée pour les demandeurs d'emploi</h2>
-        <a href="formation.html"><button>Je découvre la formation</button></a>
+        <div id="accueil">
+            <img id="habillage" src="Images\Images\photoHabillage.png" width="400">
+            <a href="formation.html"><button>Je découvre la formation</button></a>
+        </div>
+        
     </main>
     
 </body>

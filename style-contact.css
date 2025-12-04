@@ -1,6 +1,10 @@
 form{
+    padding: 6vw;
     display: flex;
     flex-direction: column;
+    background-color: var(--var-background);
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
 }
 
 input{
@@ -9,10 +13,46 @@ input{
     width: 300px;
 }
 
-#demandeur-emplois{
-    display: inline;
+[type="radio"] {
+    width: 30px;
 }
 
-#oui, #non{
-    width: 30px;
+select{
+    margin: auto;
+    margin-bottom: 2vw;
+    width: 300px;
+}
+
+button{
+    margin: auto;
+    background-color: var(--var-secondaire);
+    color:white;
+    border:none;
+    font-size: 30px;
+    padding: 10px;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    transform: scale(1.05);
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
+[href="contact.html"]{
+    color: var(--var-secondaire);
+}
+
+@media screen and (max-width: 1000px) {
+
+    input,select{
+        width:70vw
+    }
+
+    div{
+        margin-bottom: 5vw;
+    }
+
 }

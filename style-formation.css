@@ -1,4 +1,5 @@
 #description{
+    margin-top: 2vw;
     display:flex;
     flex-direction: inline;
     justify-content: center;
@@ -11,16 +12,47 @@
     padding: 2vw;
 }
 
+#description-right{
+    background-color: var(--var-principal);
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+    color:white;
+}
+
 #habillage{
     width:30vw;
 }
 
-details{
+#details-programme{
+    margin-top: 2vh;
+    margin-bottom: 5vh;
     padding: 10px;
     background-color: var(--var-background);
     text-align: left;
+
 }
 
-summary{
+#programme{
     color:var(--var-secondaire);
+}
+
+[href="formation.html"]{
+    color: var(--var-secondaire);
+}
+
+@media screen and (max-width: 1000px) {
+
+    #description{
+        flex-direction: column;
+    }
+
+    #description div{
+        width:70vw;
+        text-align: left;
+        padding: 2vw;
+    }
+
+    #habillage{
+        width:70vw;
+    }
 }

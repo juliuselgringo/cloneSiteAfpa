@@ -16,10 +16,19 @@ main{
     margin-right: 20vw;
 }
 
+.menu-classique{
+    visibility: visible;
+}
+
+.menu-compact{
+    visibility: hidden;
+}
+
 nav{
     background-color: var(--var-principal);
     padding: 10px;
     padding-left: 30px;
+    line-height: 25px;
 }
 
 nav a{
@@ -31,13 +40,36 @@ nav a{
     border-right:1px solid white;
 }
 
+nav a:hover{
+    color:var(--var-secondaire);
+}
+
 h1, h2{
     text-align: center;
 }
 
 @media screen and (max-width: 1000px) {
     main{
-        margin-left: 10vw;
-        margin-right: 10vw;
+        margin-left: 5vw;
+        margin-right: 5vw;
     }
+
+    .menu-classique{
+        visibility: collapse;
+        height:0px
+    }
+
+    .menu-compact{
+        visibility: visible;
+    }
+
+    nav a{
+        border: none;
+
+    }
+
+    input{
+        width:20vw
+    }
+
 }

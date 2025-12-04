@@ -10,7 +10,17 @@
 <body>
     <header>
         <img src="Images\Images\logo.jpeg">
-        <nav>
+        <nav class="menu-compact">
+            <details>
+                <summary>Menu</summary>
+                <div><a href="index.html">Accueil</a></div>
+                <div><a href="formation.html">Formation</a></div>
+                <div><a href="temoignages.html">Témoignages</a></div>
+                <div><a href="references.html">Nos Références</a></div>
+                <div><a href="contact.html">Contactez-nous</a></div>
+            </details>
+        </nav>
+        <nav class="menu-classique">
             <a href="index.html">Accueil</a>
             <a href="formation.html">Formation</a>
             <a href="temoignages.html">Témoignages</a>
@@ -21,18 +31,39 @@
     
     <main>
         <h1>Formulaire de prise de contacte</h1>
-        <form method="POST">
-            <input id="nom" placeholder="Saisissez votre Nom">
-            <input id="mail" placeholder="Saisissez votre Email">
-            <input id="tel" placeholder="Saisissez votre n° de téléphone">
+        <form method="GET">
+            <input id="nom" placeholder="Saisissez votre Nom" require>
+            <input id="mail" placeholder="Saisissez votre Email" require>
+            <input id="tel" placeholder="Saisissez votre n° de téléphone" require>
             <div id="demandeur-emplois">
-                <label>Etes-vous demandeur d'emplois</label>
-                <input type="radio" name="demandeur-emplois" id="oui"><label for="oui">Oui</label>
-                <input type="radio" name="demandeur-emplois" id="non"><label for="non">Non</label>
+                <label>Etes-vous demandeur d'emplois</label><br>
+                <input type="radio" name="demandeur-emplois" id="de-oui"><label for="de-oui">Oui</label>
+                <input type="radio" name="demandeur-emplois" id="de-non"><label for="de-non">Non</label>
             </div>
-            
-            
-
+            <div id="transition-pro">
+                <label>Etes-vous salarié en transition professionnelle</label><br>
+                <input type="radio" name="transition-pro" id="tp-oui"><label for="tp-oui">Oui</label>
+                <input type="radio" name="transition-pro" id="tp-non"><label for="tp-non">Non</label>
+            </div>
+            <div id="modalites">
+                <label>Modalités d'apprentissage privilégiées</label><br>
+                <input type="radio" name="modalites" id="centre"><label for="centre">En centre de formation</label>
+                <input type="radio" name="modalites" id="remote"><label for="remote">A distance</label>
+            </div>
+            <label for="region">Sélectionner la région souhaité:</label>
+            <select id="region">
+                <option></option>
+                <option>Provences Alpes Côte d'Azur</option>
+                <option>Lorraine</option>
+                <option>Auvergne</option>
+                <option>Haute Normandie</option>
+                <option>Basse Normandie</option>
+                <option>Aquitaine </option>
+                <option>Limousin</option>
+                <option>Picardie</option>
+                <option>Nord Pas De Calais</option>
+            </select>
+            <button type="submit">Envoyer</button>
         </form>
     </main>
     

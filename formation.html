@@ -10,7 +10,17 @@
 <body>
     <header>
         <img src="Images\Images\logo.jpeg">
-        <nav>
+        <nav class="menu-compact">
+            <details>
+                <summary>Menu</summary>
+                <div><a href="index.html">Accueil</a></div>
+                <div><a href="formation.html">Formation</a></div>
+                <div><a href="temoignages.html">Témoignages</a></div>
+                <div><a href="references.html">Nos Références</a></div>
+                <div><a href="contact.html">Contactez-nous</a></div>
+            </details>
+        </nav>
+        <nav class="menu-classique">
             <a href="index.html">Accueil</a>
             <a href="formation.html">Formation</a>
             <a href="temoignages.html">Témoignages</a>
@@ -28,7 +38,7 @@
                 <h3>Le métier</h3>
                 <p>Il est souvent sur son ordinateur, son smartphone ou sur sa tablette. Au courant des dernières innovations, curieux des dernières applications, le concepteur développeur informatique est capable de développer une application, une page web ou une base de données à partir d’un cahier des charges ou d’un scénario utilisateur.</p>
             </div>
-            <div>
+            <div id="description-right">
                 <h4>Appelé aussi :</h4>
                 <p>Développeur web mobile, concepteur d’applications, développeur d'applications, ingénieur d’études et développement.</p>
                 <h3>Objectifs de la formation</h3>
@@ -40,8 +50,8 @@
             </div>
         </section>
         
-        <details>
-            <summary>Le programme</summary>
+        <details id="details-programme">
+            <summary id="programme">Le programme</summary>
             <p>
                 La formation se compose de 3 modules, complétés par 1 période en entreprise.<br>
                 Période d'intégration. Accueil, présentation des objectifs de formation, connaissance de l'environnement professionnel, sensibilisation au développement durable, adaptation du parcours de formation (1 semaine).<br>

@@ -1,11 +1,44 @@
+#accueil{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--var-background);
+    padding: 1vw;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+
+#habillage{
+    margin: auto;
+    margin-bottom: 3vw;
+    margin-top: 3vw;
+    box-shadow: 8px 8px 8px grey;
+}
 
 button{
-    margin: auto;
-    text-align: center;
-    justify-items: center;
     background-color: var(--var-secondaire);
     color:white;
     border:none;
     font-size: 30px;
     padding: 10px;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    transform: scale(1.05);
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
+[href="index.html"]{
+    color: var(--var-secondaire);
+}
+
+@media screen and (max-width: 1000px) {
+
+    #habillage{
+        width:60vw
+    }
+
 }

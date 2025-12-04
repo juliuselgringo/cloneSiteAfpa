@@ -1,0 +1,17 @@
+.references{
+    padding: 2vw;
+    background-color: var(--var-background);
+
+}
+
+[href="references.html"]{
+    color: var(--var-secondaire);
+}
+
+@media screen and (max-width: 500px) {
+
+    img{
+        width:70vw
+    }
+
+}

@@ -9,6 +9,7 @@
     flex-direction: row;
     background-color: var(--var-background);
     border-bottom-right-radius: 50px;
+    box-shadow: 8px 8px 8px grey;
 }
 
 #temoin2{
@@ -29,10 +30,14 @@ p{
     padding: 1vw;
 }
 
+[href="temoignages.html"]{
+    color: var(--var-secondaire);
+}
+
 @media screen and(max-width: 1000px){
     .photo{
-    width:15vw;
-    height:18vw;
-    padding: 2vw;
-}
+        width:15vw;
+        height:18vw;
+        padding: 2vw;
+    }
 }
