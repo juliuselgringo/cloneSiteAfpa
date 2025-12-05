@@ -32,26 +32,26 @@
     <main>
         <h1>Formulaire de prise de contacte</h1>
         <form method="GET">
-            <input id="nom" placeholder="Saisissez votre Nom" require>
-            <input id="mail" placeholder="Saisissez votre Email" require>
-            <input id="tel" placeholder="Saisissez votre n° de téléphone" require>
+            <input name="name" id="nom" placeholder="Saisissez votre Nom" require>
+            <input name="email" id="mail" placeholder="Saisissez votre Email" require>
+            <input name="tel" id="tel" placeholder="Saisissez votre n° de téléphone" require>
             <div id="demandeur-emplois">
                 <label>Etes-vous demandeur d'emplois</label><br>
-                <input type="radio" name="demandeur-emplois" id="de-oui"><label for="de-oui">Oui</label>
-                <input type="radio" name="demandeur-emplois" id="de-non"><label for="de-non">Non</label>
+                <input type="radio" name="demandeur-emplois" id="de-oui" value="true"><label for="de-oui">Oui</label>
+                <input type="radio" name="demandeur-emplois" id="de-non" value="false"><label for="de-non">Non</label>
             </div>
             <div id="transition-pro">
                 <label>Etes-vous salarié en transition professionnelle</label><br>
-                <input type="radio" name="transition-pro" id="tp-oui"><label for="tp-oui">Oui</label>
-                <input type="radio" name="transition-pro" id="tp-non"><label for="tp-non">Non</label>
+                <input type="radio" name="transition-pro" id="tp-oui" value="true"><label for="tp-oui">Oui</label>
+                <input type="radio" name="transition-pro" id="tp-non" value="false"><label for="tp-non">Non</label>
             </div>
             <div id="modalites">
                 <label>Modalités d'apprentissage privilégiées</label><br>
-                <input type="radio" name="modalites" id="centre"><label for="centre">En centre de formation</label>
-                <input type="radio" name="modalites" id="remote"><label for="remote">A distance</label>
+                <input type="radio" name="modalites" id="centre" value="0"><label for="centre">En centre de formation</label>
+                <input type="radio" name="modalites" id="remote" value="1"><label for="remote">A distance</label>
             </div>
             <label for="region">Sélectionner la région souhaité:</label>
-            <select id="region">
+            <select name="region" id="region">
                 <option></option>
                 <option>Provences Alpes Côte d'Azur</option>
                 <option>Lorraine</option>
@@ -66,6 +66,14 @@
             <button type="submit">Envoyer</button>
         </form>
     </main>
-    
+    <footer>
+        <hr>
+        <p>Julien Rousselot</p>
+        <p>julien.rousselot@hotmail.fr</p>
+        <p>Concepteur et Developpeur d'Application 2025-2026</p>
+        <a href="https://github.com/juliuselgringo" target="_blank"><img src="Images\Images\github.png"></a>
+        <a href="https://www.linkedin.com/in/julien-rousselot-41bb119b/" target="_blank"><img src="Images\Images\linkedin.png"></a>
+        <a href="https://www.juliuselgringo.fr" target="_blank"><img src="Images\Images\logoJr.png" height="60px"></a>
+    </footer>
 </body>
 </html>
